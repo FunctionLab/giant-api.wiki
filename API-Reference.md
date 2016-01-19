@@ -1,27 +1,32 @@
-> [Wiki](Home) ▸ **API Reference**
+> [Wiki](Home) ▸ **API reference**
 
-## API Root and Endpoints
+## API root and endpoints
 
 Root URL for all GIANT API calls is `giant-api.princeton.edu`. The API endpoint for any function is simply the function name appended to the API root. For example, the endpoint for [tissues](#tissues) is `giant-api.princeton.edu/tissues`. Calls made to this endpoint will always refer to the most recent version of the API. To refer to a specific API version, you can optionally append the version number, in (*major version*).(*minor version*), format to the default endpoint. For example, `giant-api.princeton.edu/tissues/0.1` will use version 0.1 of the API.
 
-## Response Format
+## Response format
 
 API responses can be returned either in JSON or HTML. JSON is the default for non-browser clients (e.g., cURL or AJAX requests) and HTML is the default for browsers, which makes it easier to visualize results. If JSON output is desired on a browser, the default setting can be overridden using the `format` form field. For example, `http://giant-api.princeton.edu/tissues?format=json` will always return a JSON response even on a browser. Similarly `http://giant-api.princeton.edu/tissues?format=api` will always return an HTML response even on a command line client.
 
-## API Functions
+## API functions
 
-**Querying Gene Networks**
+**Tissue-specific functional networks for human (aka GIANT)**
 
 * [GET /networks/:tissue/:gene](#networks-get)
 * [POST /networks](#networks-post)
 
-**Managing NetWAS Jobs**
+**Global functional networks for multiple organisms (aka IMP)**
+
+* [GET /imp/:organism/:tissue/:gene](#imp-get)
+* [POST /imp](#imp-post)
+
+**NetWAS**
 
 * [POST /netwas](#netwas)
 * [GET /netwas/:id](#netwas-id)
 * [POST /netwas/:id/start](#netwas-start)
 
-**Helper Functions**
+**Helper functions**
 
 * [GET /tissues](#tissues)
 * [GET /tissues/:tissue](#tissues-tissue)
@@ -30,7 +35,7 @@ API responses can be returned either in JSON or HTML. JSON is the default for no
 
 ***
 
-## Querying Gene Networks
+## Tissue-specific functional networks for human (aka GIANT)
 
 <a name="networks-get" href="#networks-get">#</a> **GET** /networks/:tissue/:gene[+:gene2[...]]
 
@@ -49,7 +54,13 @@ Parameter | Description
 
 ***
 
-## Managing NetWAS Jobs
+## Global functional networks for multiple organisms (aka IMP)
+
+<a name="imp-get" href="#imp-get">#</a> **GET** /imp/:organism/:tissue/:gene]
+
+***
+
+## NetWAS
 
 <a name="netwas" href="#netwas">#</a> **POST** /netwas
 
@@ -78,7 +89,7 @@ Starts SVM training for the NetWAS job identified by the specified job ID (**:id
 
 ***
 
-## Helper Functions
+## Helper functions
 
 <a name="tissues" href="#tissues">#</a> **GET** /tissues
 
