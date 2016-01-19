@@ -56,7 +56,19 @@ Parameter | Description
 
 ## Global functional networks for multiple organisms (aka IMP)
 
-<a name="imp-get" href="#imp-get">#</a> **GET** /imp/:organism/:tissue/:gene]
+<a name="imp-get" href="#imp-get">#</a> **GET** /imp/:organism/:gene
+
+Returns the functional network for a specified organism (**:organism**) and a gene (**:gene**). The result graph contains all edges with weights of at least 10%. The following 7 organisms are currently supported:
+
+| Organism | Alternative specifier(s) |
+| --- | --- |
+|`worm` | `c_elegans` |
+|`zebrafish` | `d_rerio` |
+|`fly` | `fruitfly`, `d_melanogaster` |
+|`human` | `h_sapiens` |
+|`mouse` | `m_musculus`, `mus_musculus` |
+|`rat` | `r_norvegicus` |
+|`yeast` | `s_cerevisiae` |
 
 ***
 
