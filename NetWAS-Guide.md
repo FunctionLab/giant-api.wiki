@@ -42,8 +42,8 @@ $ curl http://giant-api.princeton.edu/netwas/jobs \
        -F title="NetWAS cURL demo"                \
        -F email="email@example.com"               \
        -F gwas_file="@aloof_vegas.txt"            \
-       -F gwas_file_format="vegas"                \
-       -F tissue_network="api-demo"               \
+       -F gwas_format="vegas"                     \
+       -F tissue="api-demo"                       \
        -F p_value=0.01
 ```
 
@@ -56,8 +56,8 @@ This will return a JSON response like the following.
     "title": "NetWAS cURL demo",
     "email": "email@example.com",
     "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
+    "gwas_format": "vegas",
+    "tissue": "api-demo",
     "p_value": "0.0100",
     "log_file": null,
     "result_file": null,
@@ -87,8 +87,8 @@ This will return the same JSON response as before.
     "title": "NetWAS cURL demo",
     "email": "email@example.com",
     "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
+    "gwas_format": "vegas",
+    "tissue": "api-demo",
     "p_value": "0.0100",
     "log_file": null,
     "result_file": null,
@@ -111,8 +111,8 @@ This will respond with the status of the job changed to `queued`.
     "title": "NetWAS cURL demo",
     "email": "email@example.com",
     "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
+    "gwas_format": "vegas",
+    "tissue": "api-demo",
     "p_value": "0.0100",
     "log_file": null,
     "result_file": null,
@@ -135,8 +135,8 @@ About 15 seconds after starting the job in the previous section, we can query it
     "title": "NetWAS cURL demo",
     "email": "email@example.com",
     "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
+    "gwas_format": "vegas",
+    "tissue": "api-demo",
     "p_value": "0.0100",
     "log_file": "http://giant-api.princeton.edu/media/results/.../log.txt",
     "result_file": null,
@@ -169,7 +169,7 @@ The status and log queries can be repeated as necessary until the job completes.
 
 ### Viewing results of a completed NetWAS job
 
-Once NetWAS jobs start executing, they normally complete between 15 to 30 minutes later. In this special demo mode however (as indicated by `tissue_network="api-demo"` in the job definition), jobs are simulated to complete in about 1 minute. We can check the updated status as usual.
+Once NetWAS jobs start executing, they normally complete between 15 to 30 minutes later. In this special demo mode however (as indicated by `tissue="api-demo"` in the job definition), jobs are simulated to complete in about 1 minute. We can check the updated status as usual.
 
 ```
 $ curl http://giant-api.princeton.edu/netwas/1.0/jobs/8fec8bb2-8f38-442b-93ca-89ca01573cfa
@@ -179,8 +179,8 @@ $ curl http://giant-api.princeton.edu/netwas/1.0/jobs/8fec8bb2-8f38-442b-93ca-89
     "title": "NetWAS cURL demo",
     "email": "email@example.com",
     "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
+    "gwas_format": "vegas",
+    "tissue": "api-demo",
     "p_value": "0.0100",
     "log_file": "http://giant-api.princeton.edu/media/results/.../log.txt",
     "result_file": "http://giant-api.princeton.edu/media/results/.../result.txt",
