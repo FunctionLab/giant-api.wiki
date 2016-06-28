@@ -157,7 +157,7 @@ When `enum=true` is used, the structure of the JSON response returned by the API
 #### BioJS
 
 <p align=center>
-<a href="http://biojs.io/d/giant-api-biojs"><img src="https://raw.githubusercontent.com/amr4/giant-api-doc/master/resources/wiki/giant-api-biojs.png" hspace="0" vspace="10" height="350"></a>
+<a href="http://biojs.io/d/giant-api-biojs"><img src="https://raw.githubusercontent.com/FunctionLab/giant-api/master/resources/wiki/giant-api-biojs.png" hspace="0" vspace="10" height="350"></a>
 <br>
 [ <a href="http://biojs.io/d/giant-api-biojs">Demo</a> | 
   <a href="https://github.com/amr4/giant-api-biojs">GitHub</a> | 
