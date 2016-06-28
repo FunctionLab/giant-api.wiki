@@ -146,7 +146,7 @@ Same example using the web API:
 #### D3
 
 <p align=center>
-<a href="http://bl.ocks.org/amr4/7c8435e6cbf8f4daaf27"><img src="https://raw.githubusercontent.com/amr4/giant-api-doc/master/resources/gist/giant-api-d3.690.png" hspace="0" vspace="0" height="240"></a>
+<a href="http://bl.ocks.org/amr4/7c8435e6cbf8f4daaf27"><img src="https://raw.githubusercontent.com/FunctionLab/giant-api/master/resources/gist/giant-api-d3.690.png" hspace="0" vspace="0" height="240"></a>
 <br>
 [ <a href="http://bl.ocks.org/amr4/7c8435e6cbf8f4daaf27">Demo</a> | 
   <a href="https://gist.github.com/amr4/7c8435e6cbf8f4daaf27">Gist</a> ]
