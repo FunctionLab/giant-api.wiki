@@ -14,6 +14,7 @@ API responses can be returned either in JSON or HTML. JSON is the default for no
 
 * [GET /networks/:tissue/:gene](#networks-get)
 * [POST /networks](#networks-post)
+* [POST /networks/evidence](#networks-evidence-post)
 
 **Global functional networks for multiple organisms (aka IMP)**
 
@@ -51,6 +52,19 @@ Parameter | Description
 `gene[+gene2[...]]` | One or more gene names. See [genes](#genes) for valid gene names.
 `[size]` | Number of genes in the network in addition to the query genes (default = 50)
 `[prior]` | Prior probability used in predictions (default = 0.1)
+
+<a name="networks-evidence-post" href="#networks-evidence-post">#</a> **POST** /networks/evidence
+
+The **networks/evidence** endpoint is used to query datasets (i.e., evidence)
+supporting a predicted functional relationship between any two genes in a tissue
+context. The tissue is specified using the **tissue** parameter, and the gene
+pair is specified using the **source** and **target** parameters.
+
+Parameter | Description
+---|---
+`tissue` | Tissue name. See [tissues](#tissues) for valid tissue names.
+`source` | Name of the first gene in a gene pair. See [genes](#genes) for valid gene names.
+`target` | Name of the second gene in a gene pair.
 
 ***
 
