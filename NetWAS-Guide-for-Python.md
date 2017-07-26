@@ -194,11 +194,16 @@ Jobs can be started and their progress monitored.
 ...
 ```
 
-When the jobs are completed, read their results into data frames.
+When the jobs are completed (and if you install pandas), you can read their results into data frames.
 
 ```
->>> df1 = nj1.result()
->>> df2 = nj2.result()
+>>> from StringIO import StringIO
+>>> from pandas import DataFrame
+>>> ss1 = StringIO(nj1.result())
+>>> df1 = DataFrame.from_csv(ss1,sep='\t')
+>>> ss2 = StringIO(nj2.result())
+>>> df2 = DataFrame.from_csv(ss2,sep='\t')
+
 >>> df1.head()
 
          assoc    z_val
@@ -253,15 +258,13 @@ IQGAP1           -1     0.534167            -1      0.685550
 
 ## Testing
 
-Source code for the previous two examples are provided in `example-1.py` and `example-2.py` scripts respectively. These can be executed using:
+Source code for two examples are provided in `demo.py` and `netwas.py` scripts respectively. These can be executed using:
 
 
 ```
-$ python -i example-1.py
-$ python -i example-2.py
+$ python -i demo.py
+$ python -i netwas.py
 ```
-
-The corresponding sample output files are `example-1.py.out` and `example-2.py.out` in the `outputs` directory.
 
 ---
 
@@ -294,21 +297,21 @@ Define and start a new NetWAS job, record its ID, then exit Python.
 Now start a new Python session and retrieve the previous job using its ID.
 
 ```
->>> nj1 = NetwasJob.from_server('a99e5848-ee59-4e55-a8d2-95186441634c')
+>>> nj1 = NetwasJob.from_server('1461585d-89d6-4c63-a0b1-d40d32cccce7')
 >>> nj1
 {
-    "id": "a99e5848-ee59-4e55-a8d2-95186441634c",
-    "created": "2015-08-06T19:54:46Z",
-    "title": "NetWAS job retrieval demo",
+    "id": "1461585d-89d6-4c63-a0b1-d40d32cccce7",
+    "created": "2017-07-26T18:47:32Z",
+    "title": "GIANT API NetWAS Example in Python",
     "email": "",
-    "gwas_file": "http://giant-api.princeton.edu/media/uploads/.../aloof_vegas.txt",
-    "gwas_file_format": "vegas",
-    "tissue_network": "api-demo",
-    "p_value": "0.0100",
-    "log_file": "http://giant-api.princeton.edu/media/results/.../log.txt",
-    "result_file": "http://giant-api.princeton.edu/media/results/.../result.txt",
+    "gwas_file": "http://giant-api.princeton.edu/media/netwas/uploads/1461585d-89d6-4c63-a0b1-d40d32cccce7/bmi-2012.out",
+    "tissue": "api-demo",
+    "p_value": 0.01,
+    "log_file": "http://giant-api.princeton.edu/media/netwas/results/1461585d-89d6-4c63-a0b1-d40d32cccce7/log.txt",
+    "results_file": "http://giant-api.princeton.edu/media/netwas/results/1461585d-89d6-4c63-a0b1-d40d32cccce7/results.txt",
     "status": "completed"
 }
+
 >>> print nj1.result().head()
 
         assoc     z_val
