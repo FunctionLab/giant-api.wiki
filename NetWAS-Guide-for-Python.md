@@ -312,8 +312,8 @@ Now start a new Python session and retrieve the previous job using its ID.
     "status": "completed"
 }
 
->>> >>> for line in result.splitlines()[0:10]:
-    print line
+>>> for line in result.splitlines()[0:10]:
+        print line
 
 gene	class	z_score
 FOXI2	-1	0.507116
