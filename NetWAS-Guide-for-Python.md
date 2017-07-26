@@ -50,12 +50,12 @@ Define a new NetWAS job.
 ```
 >>> nj1 = NetwasJob(title="NetWAS Python client demo I", 
 	   			    gwas_file="./inputs/aloof_vegas.txt", 
-				    gwas_file_format="vegas", 
-				    tissue_network="api-demo", 
+				    gwas_format="vegas", 
+				    tissue="api-demo", 
 				    p_value=0.01)
 ```
 
-The keyword argument `tissue_network='api-demo'` will invoke a special demo mode on the GIANT servers, simulating a short NetWAS job. (Ordinary NetWAS jobs take up to 30 minutes to complete.) 
+The keyword argument `tissue='api-demo'` will invoke a special demo mode on the GIANT servers, simulating a short NetWAS job. (Ordinary NetWAS jobs take up to 30 minutes to complete.) 
 
 You can optionally include an email address using the keyword argument `email='email@example.com'`, which will receive notification of job results. 
 
