@@ -162,16 +162,16 @@ COX5B	-1	0.381948
 The second example illustrates NetWAS with actual networks. Define two jobs with the same GWAS file but on different tissues.
 
 ```
->>> nj1 = NetwasJob(title="GIANT API Python Client Example 2 - Heart",
-                    gwas_file="./inputs/bmi-2012.txt",
-                    gwas_file_format="vegas",
-                    tissue_network="heart",
-                    p_value=0.05)
->>> nj2 = NetwasJob(title="GIANT API Python Client Example 2 - Muscle",
-                    gwas_file="./inputs/bmi-2012.txt",
-                    gwas_file_format="vegas",
-                    tissue_network="muscle",
-                    p_value=0.05)
+>>> nj1 = NetwasJob(title="GIANT API Python Client Example - Heart", 
+	   			    gwas_file="./bmi-2012.out", 
+				    gwas_format="vegas", 
+				    tissue="heart", 
+				    p_value=0.05)
+>>> nj2 = NetwasJob(title="GIANT API Python Client Example - Muscle", 
+                    	   			    gwas_file="./bmi-2012.out", 
+                    				    gwas_format="vegas", 
+                    				    tissue="muscle", 
+                    				    p_value=0.01)
 ```
 
 Jobs can be started and their progress monitored.
