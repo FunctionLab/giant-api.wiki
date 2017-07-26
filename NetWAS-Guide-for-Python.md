@@ -28,7 +28,7 @@ NetWAS job can be analyzed using Pandas data frames. Scientific Python distribut
 
 ```
 $ git clone https://github.com/FunctionLab/giant-api.git
-$ cd client/python
+$ cd giant-api/client/python
 ```
 
 Include `from giantapi import NetwasJob` in your Python session or scripts.
