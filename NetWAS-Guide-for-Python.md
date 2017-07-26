@@ -49,7 +49,7 @@ Define a new NetWAS job.
 
 ```
 >>> nj1 = NetwasJob(title="NetWAS Python client demo I", 
-	   			    gwas_file="./inputs/aloof_vegas.txt", 
+	   			    gwas_file="./bmi-2012.out", 
 				    gwas_format="vegas", 
 				    tissue="api-demo", 
 				    p_value=0.01)
