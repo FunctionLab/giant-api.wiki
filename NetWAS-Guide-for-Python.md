@@ -14,12 +14,6 @@
 
 `$ pip install requests`
 
-### Pandas (Python Data Analysis Library)
-
-NetWAS job results are returned in [Pandas data frames](http://pandas.pydata.org/pandas-docs/stable/dsintro.html#dataframe). Scientific Python distributions such as Anaconda will already have [Pandas](http://pandas.pydata.org). Otherwise, it can be installed using:
-
-`$ pip install pandas`
-
 ---
 
 ## Installation ##
@@ -144,16 +138,21 @@ After a short while, results of the demo will be available.
 The result file can be downloaded from the given URL or it can be returned as a Pandas data frame:
 
 ```
->>> df1 = nj1.result()
->>> df1.head()
+>>> result = nj1.result()
+>>> for line in result.split('\n')[0:10]:
+    print line
 
-        assoc     z_val
-gene                   
-ABL1       -1  0.822598
-MAP3K3     -1  0.655722
-FOXO1      -1  0.641937
-ARL2BP     -1  0.560576
-DHCR24     -1  0.547778
+gene	class	z_score
+FOXI2	-1	0.507116
+DHCR24	-1	0.498371
+MRPL12	-1	0.471051
+NMI	-1	0.453594
+TWF1	-1	0.452324
+ZBTB24	-1	0.451116
+FGF2	-1	0.438866
+GOLM1	-1	0.38386
+COX5B	-1	0.381948
+
 ```
 
 ---
