@@ -147,7 +147,7 @@ The result file can be downloaded from the given URL or it can be returned as a 
 
 ```
 >>> result = nj1.result()
->>> for line in result.split('\n')[0:10]:
+>>> for line in result.splitlines()[0:10]:
     print line
 
 gene	class	z_score
@@ -278,9 +278,9 @@ Define and start a new NetWAS job, record its ID, then exit Python.
 
 ```
 >>> nj1 = NetwasJob(title="NetWAS job retrieval demo",
-	   			    gwas_file="./inputs/aloof_vegas.txt",
-				    gwas_file_format="vegas",
-				    tissue_network="api-demo",
+		   	           gwas_file="./bmi-2012.out", 
+				    gwas_format="vegas", 
+				    tissue="api-demo", 
 				    p_value=0.01)
 >>> nj1.start()
 >>> nj1
@@ -312,13 +312,23 @@ Now start a new Python session and retrieve the previous job using its ID.
     "status": "completed"
 }
 
->>> print nj1.result().head()
+>>> >>> for line in result.splitlines()[0:10]:
+    print line
 
-        assoc     z_val
-gene
-ABL1       -1  0.822598
-MAP3K3     -1  0.655722
-FOXO1      -1  0.641937
-ARL2BP     -1  0.560576
-DHCR24     -1  0.547778
+gene	class	z_score
+FOXI2	-1	0.507116
+DHCR24	-1	0.498371
+MRPL12	-1	0.471051
+NMI	-1	0.453594
+TWF1	-1	0.452324
+ZBTB24	-1	0.451116
+FGF2	-1	0.438866
+GOLM1	-1	0.38386
+COX5B	-1	0.381948
+LRRC27	-1	0.378153
+NPNT	-1	0.37708
+CNPY3	-1	0.376211
+RPL29	-1	0.374641
+RPL21	-1	0.374403
+
 ```
