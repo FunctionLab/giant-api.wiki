@@ -206,7 +206,7 @@ When the jobs are completed (and if you install pandas), you can read their resu
 
 >>> df1.head()
 
-         assoc    z_val
+        class   z_score
 gene                   
 NAP1L1      -1  2.06044
 LMF1        -1  1.81052
@@ -216,7 +216,7 @@ TMEM30A     -1  1.66365
 
 >>> df2.head()
 
-        assoc     z_val
+       class   z_score
 gene                   
 KRT6B      -1  0.817125
 EFTUD2     -1  0.793585
@@ -231,7 +231,7 @@ Result data frames can be joined on the gene column for comparison.
 >>> dfc = df1.join(df2, lsuffix='_heart', rsuffix='_muscle')
 >>> dfc.head()
 
-         assoc_heart  z_val_heart  assoc_muscle  z_val_muscle
+         class_heart  z_score_heart  class_muscle  z_score_muscle
 gene                                                         
 NAP1L1            -1      2.06044            -1     -0.076636
 LMF1              -1      1.81052            -1      0.054080
@@ -244,11 +244,11 @@ Results can be filtered or processed using the standard [Pandas dataframe functi
 same direction for both tissues. (Although the *z*-scores were too small in this particular example to be meaningful.)
 
 ```
->>> dfc[(dfc['assoc_heart'] * dfc['assoc_muscle'] > 0) & 
-        (dfc['z_val_heart' ] > 0.5) & 
-        (dfc['z_val_muscle'] > 0.5)]
+>>> dfc[(dfc['class_heart'] * dfc['class_muscle'] > 0) & 
+        (dfc['z_score_heart' ] > 0.5) & 
+        (dfc['z_score_muscle'] > 0.5)]
 
-        assoc_heart  z_val_heart  assoc_muscle  z_val_muscle
+        class_heart, z_score_heart, class_muscle, z_score_muscle
 gene
 SNRPN            -1     1.153500            -1      0.615083
 IQGAP1           -1     0.534167            -1      0.685550
