@@ -25,8 +25,8 @@ NetWAS job results are returned in [Pandas data frames](http://pandas.pydata.org
 ## Installation ##
 
 ```
-$ hg clone https://bitbucket.org/amr4/giant-api-python
-$ cd giant-api-python/1.0
+$ git clone https://github.com/FunctionLab/giant-api.git
+$ cd client/python
 ```
 
 Include `from giant import NetwasJob` in your Python session or scripts.
