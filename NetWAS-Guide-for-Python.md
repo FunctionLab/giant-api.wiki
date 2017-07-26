@@ -29,7 +29,7 @@ $ git clone https://github.com/FunctionLab/giant-api.git
 $ cd client/python
 ```
 
-Include `from giant import NetwasJob` in your Python session or scripts.
+Include `from giantapi import NetwasJob` in your Python session or scripts.
 
 ---
 
@@ -41,9 +41,9 @@ After installation, start a Python session.
 
 `$ python`
 
-Import `NetwasJob` from the GIANT module.
+Import `NetwasJob` from the giantapi module.
 
-`>>> from giant import NetwasJob`
+`>>> from giantapi import NetwasJob`
 
 Define a new NetWAS job.
 
