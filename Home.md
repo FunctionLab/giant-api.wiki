@@ -14,6 +14,3 @@ The goal of the **GIANT API** project is to allow programmatic access to GIANT c
 2. [GIANT website](http://giant.princeton.edu/)
 3. [NetWAS website](http://giant.princeton.edu/gwas/create_new)
 
-## Contributors
-
-[<img src="https://avatars0.githubusercontent.com/u/13558429?v=3&s=60" style="border-radius: 50%;" alt="@amr4" />](https://github.com/amr4)
