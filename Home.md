@@ -2,11 +2,11 @@ The goal of the **GIANT API** project is to allow programmatic access to GIANT c
 
 ## Resources
 
-* [API Reference](API Reference) describes all API endpoints, options, and parameters.
-* [Examples](Examples) page contains short demonstrations of how to make API calls.
+* [[API Reference|API Reference]] describes all API endpoints, options, and parameters.
+* [[Examples|Examples]] page contains short demonstrations of how to make API calls.
 * Tutorials guide the user through more detailed examples of API use.
-  * [NetWAS Guide](NetWAS Guide)
-  * [NetWAS Guide for Python](NetWAS Guide for Python)
+  * [[NetWAS Guide|NetWAS Guide]]
+  * [[NetWAS Guide for Python|NetWAS Guide for Python]]
 
 ## References
 
