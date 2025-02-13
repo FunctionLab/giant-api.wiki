@@ -1,3 +1,10 @@
+# WARNING
+The **giant-api** is now **retired**, please use [HumanBase API](https://hb.flatironinstitute.org/api/docs/)
+
+(The examples below need to be rewritten according to HB API docs).
+
+---
+
 See examples of API usage for:
 
 * [Functional Gene Networks](#functional-gene-networks)
